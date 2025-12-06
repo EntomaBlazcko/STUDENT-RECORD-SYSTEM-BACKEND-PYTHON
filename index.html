@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Record System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Record System</h1>
+
+      <div id="formSection">
+        <input type="hidden" id="studentId" />
+
+        <div class="form-row">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" placeholder="Ex: Juan" />
+        </div>
+
+        <div class="form-row">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" placeholder="Ex: Dela Cruz" />
+        </div>
+
+        <div class="form-row">
+          <label for="course">Course</label>
+          <input type="text" id="course" placeholder="Ex: BSCE" />
+        </div>
+
+        <div class="form-row">
+          <label for="section">Section</label>
+          <input type="text" id="section" placeholder="Ex: 3A" />
+        </div>
+
+        <div class="form-actions">
+          <button id="submit">Add Student</button>
+          <button id="update" style="display: none">Update Student</button>
+        </div>
+      </div>
+
+      <div id="tableSection">
+        <table>
+          <thead>
+            <tr>
+              <th>Seq No.</th>
+              <th>ID No.</th>
+              <th>First Name</th>
+              <th>Last Name</th>
+              <th>Course</th>
+              <th>Section</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="7">No records found</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div id="paginationControls">
+        <button id="prevPage" disabled>&lt; Prev</button>
+        <span id="pageInfo">Page 1 of 1</span>
+        <button id="nextPage">Next &gt;</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
